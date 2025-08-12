@@ -1,0 +1,7 @@
+<suite name="CucumberTestSuite">
+    <test name="CucumberTests">
+        <classes>
+            <class name="src.test.java.runner.TestRunner"/>
+        </classes>
+    </test>
+</suite>
